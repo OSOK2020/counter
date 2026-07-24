@@ -1,0 +1,60 @@
+<html>
+    <head>
+        <title>Keep-Count</title>
+        <style>
+            body {
+                /* Set the background image */
+                background-image: url('tranquil-fall-landscape-open-field-colorful-trees-photo.jpg');
+                background-size: cover;
+                background-blend-mode: lighten;
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+            h1 {
+                font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+                font-size: 30px;
+                margin-top: 10px;
+                margin-bottom: 10px;
+                color: aliceblue;
+            }
+            h2 {
+                font-size: 50px;
+                margin-top: 10px;
+                margin-bottom: 10px;
+                color: aliceblue;
+            }
+            button {
+                border: none;
+                width: 200px;
+                height: 40px;
+                box-sizing: border-box;
+                padding-top: 10px;
+                padding-bottom: 10px;
+                color: white;
+                font-weight: bold;
+                margin-bottom: 5px;
+                border-radius: 5px;
+            }
+            #increment-btn{
+                background: rgb(12, 0, 139);
+            }
+            #save-btn{
+                background: darkgreen;
+            }
+            p{
+                color: aliceblue
+                ;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Row count:</h1>
+        <h2 id="count-el">0</h2>
+        <button id="increment-btn" onclick="increment()">INCREMENT</button>
+        <button id="save-btn" onclick="save()">SAVE</button>
+        <p id="save-el">Previous entries: <span id="entries-el"></span></p>
+        <script src="counter.js"></script>
+    </body>
+</html>
